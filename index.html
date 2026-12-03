@@ -1359,11 +1359,8 @@
   </div>
 
   <script>
-    // شماره واتساپ سفارشات (بدون + و بدون صفر اول)
     const WHATSAPP_NUMBER = "93701337017";
-
-    // لینک Google Apps Script را بعداً اینجا بگذارید تا سفارش‌ها و عکس‌ها مستقیم در Google Drive و Google Sheets ذخیره شوند
-    const GOOGLE_SCRIPT_URL = "";
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx-3mN6At9VZJ3FITkOa62gHjMkbgYP514f0YYjMzXeEVEi5R2zMwkVOE6AEpjskyGiOw/exec";
 
     const PRODUCTS = [
       // PUBG Mobile UC
@@ -1559,7 +1556,6 @@
       document.getElementById("mCat").textContent = meta.label;
       document.getElementById("mPrice").textContent = `${formatAFN(selectedProduct.price)} افغانی`;
 
-      // Reset states
       document.getElementById("orderFormContainer").classList.remove("hidden");
       document.getElementById("orderSuccessBox").classList.remove("show");
       document.getElementById("siteOrderForm").reset();
@@ -1598,7 +1594,6 @@
       if (e.target.id === "orderModal") closeModal();
     }
 
-    // Compress and preview selected screenshot
     function handleFileSelect(event) {
       showError("");
       const file = event.target.files && event.target.files[0];
@@ -1711,7 +1706,6 @@
           });
         }
 
-        // Build WhatsApp follow-up message with tracking code
         const waText = [
           `سلام، سفارش من در سایت Nexify ثبت شد:`,
           `کد پیگیری: ${trackCode}`,
