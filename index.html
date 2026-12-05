@@ -1,10 +1,18 @@
+```html
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>نکسیفای ایران | Nexify — خرید یوسی پابجی، استارز و پریمیوم تلگرام</title>
-  <meta name="description" content="خرید فوری و قانونی یوسی پابجی موبایل، استارز تلگرام و اشتراک پریمیوم تلگرام با قیمت شفاف به تومان و تحویل سریع بدون نیاز به رمز." />
+  <title>نکسیفای | Nexify — خرید یوسی پابجی، استارز و پریمیوم تلگرام</title>
+  <meta name="description" content="خرید فوری و قانونی یوسی پابجی موبایل، استارز تلگرام و اشتراک پریمیوم تلگرام با قیمت شفاف به افغانی و تحویل سریع بدون نیاز به رمز." />
+  <meta name="google-site-verification" content="GOOGLE_SEARCH_CONSOLE_CODE" />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+  <meta property="og:title" content="نکسیفای | Nexify — خرید یوسی پابجی، استارز و پریمیوم تلگرام" />
+  <meta property="og:description" content="خرید فوری و قانونی یوسی پابجی موبایل، استارز تلگرام و پریمیوم تلگرام با قیمت شفاف به افغانی." />
+  <meta property="og:image" content="https://santoktokzars-hub.github.io/nexify/logo.jpg" />
+  <meta property="og:url" content="https://santoktokzars-hub.github.io/nexify/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -20,8 +28,8 @@
       --muted: #94a3b8;
       --primary: #3b82f6;
       --primary-2: #6366f1;
-      --tg: #229ed9;
-      --tg-dark: #1479ab;
+      --wa: #25d366;
+      --wa-dark: #128c7e;
       --gold: #f59e0b;
       --star: #38bdf8;
       --premium: #a855f7;
@@ -42,7 +50,7 @@
       min-height: 100vh;
       overflow-x: hidden;
       background-image:
-        radial-gradient(circle at 12% 6%, rgba(34, 158, 217, 0.18), transparent 36%),
+        radial-gradient(circle at 12% 6%, rgba(59, 130, 246, 0.18), transparent 36%),
         radial-gradient(circle at 88% 12%, rgba(168, 85, 247, 0.15), transparent 36%),
         radial-gradient(circle at 50% 90%, rgba(245, 158, 11, 0.09), transparent 44%);
     }
@@ -76,32 +84,40 @@
       width: 42px;
       height: 42px;
       border-radius: 13px;
-      background: linear-gradient(135deg, #229ed9, #6366f1);
+      background: linear-gradient(135deg, #3b82f6, #6366f1);
       display: grid;
       place-items: center;
-      box-shadow: 0 8px 24px rgba(34, 158, 217, 0.34);
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.34);
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-title { font-size: 1.04rem; font-weight: 900; line-height: 1.2; }
     .brand-sub { font-size: 0.73rem; color: var(--muted); }
 
-    .btn-tg-top {
+    .btn-wa-top {
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      background: linear-gradient(135deg, var(--tg), var(--tg-dark));
+      background: linear-gradient(135deg, var(--wa), var(--wa-dark));
       color: #ffffff;
       font-weight: 800;
       font-size: 0.83rem;
       padding: 10px 15px;
       border-radius: 12px;
-      box-shadow: 0 8px 22px rgba(34, 158, 217, 0.3);
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.28);
       transition: transform 0.2s ease, filter 0.2s ease;
       white-space: nowrap;
     }
 
-    .btn-tg-top:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn-wa-top:hover { transform: translateY(-2px); filter: brightness(1.08); }
 
     /* Hero */
     .hero { padding: 44px 0 28px; text-align: center; }
@@ -112,9 +128,9 @@
       gap: 8px;
       padding: 6px 15px;
       border-radius: 999px;
-      background: rgba(34, 158, 217, 0.13);
-      border: 1px solid rgba(34, 158, 217, 0.34);
-      color: #bae6fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.34);
+      color: #bfdbfe;
       font-size: 0.81rem;
       font-weight: 700;
       margin-bottom: 16px;
@@ -245,7 +261,7 @@
       outline: none;
     }
 
-    .search-box input:focus { border-color: var(--tg); }
+    .search-box input:focus { border-color: var(--primary); }
 
     .search-box svg {
       position: absolute;
@@ -287,10 +303,10 @@
     .tab-btn:hover { border-color: var(--border-strong); color: var(--text); }
 
     .tab-btn.active {
-      background: linear-gradient(135deg, var(--tg), var(--primary-2));
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
       color: #fff;
       border-color: transparent;
-      box-shadow: 0 8px 20px rgba(34, 158, 217, 0.3);
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
     }
 
     .tab-count {
@@ -423,9 +439,9 @@
     .btn-order {
       padding: 9px 14px;
       border-radius: 11px;
-      border: 1px solid rgba(34, 158, 217, 0.45);
-      background: rgba(34, 158, 217, 0.16);
-      color: #e0f2fe;
+      border: 1px solid rgba(59, 130, 246, 0.45);
+      background: rgba(59, 130, 246, 0.16);
+      color: #dbeafe;
       font-size: 0.82rem;
       font-weight: 800;
       cursor: pointer;
@@ -434,7 +450,7 @@
     }
 
     .btn-order:hover {
-      background: linear-gradient(135deg, var(--tg), var(--primary-2));
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
       color: #fff;
       border-color: transparent;
     }
@@ -472,9 +488,9 @@
       width: 30px;
       height: 30px;
       border-radius: 10px;
-      background: rgba(34, 158, 217, 0.18);
-      border: 1px solid rgba(34, 158, 217, 0.35);
-      color: #7dd3fc;
+      background: rgba(59, 130, 246, 0.18);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #93c5fd;
       display: grid;
       place-items: center;
       font-weight: 800;
@@ -507,21 +523,21 @@
 
     .footer-meta { font-size: 0.82rem; color: var(--muted); }
 
-    .footer-tg {
+    .footer-wa {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       font-weight: 800;
       font-size: 0.88rem;
-      color: #7dd3fc;
+      color: #86efac;
       padding: 8px 14px;
       border-radius: 11px;
-      background: rgba(34, 158, 217, 0.12);
-      border: 1px solid rgba(34, 158, 217, 0.28);
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(37, 211, 102, 0.28);
     }
 
-    /* Floating Telegram */
-    .float-tg {
+    /* Floating WhatsApp */
+    .float-wa {
       position: fixed;
       bottom: 20px;
       left: 20px;
@@ -529,15 +545,15 @@
       width: 56px;
       height: 56px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--tg), var(--tg-dark));
+      background: linear-gradient(135deg, var(--wa), var(--wa-dark));
       color: #fff;
       display: grid;
       place-items: center;
-      box-shadow: 0 12px 30px rgba(34, 158, 217, 0.44);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.42);
       transition: transform 0.2s ease;
     }
 
-    .float-tg:hover { transform: scale(1.07); }
+    .float-wa:hover { transform: scale(1.07); }
 
     /* Modal */
     .modal-backdrop {
@@ -593,8 +609,8 @@
     }
 
     .selected-box {
-      background: rgba(34, 158, 217, 0.11);
-      border: 1px solid rgba(34, 158, 217, 0.28);
+      background: rgba(59, 130, 246, 0.11);
+      border: 1px solid rgba(59, 130, 246, 0.28);
       border-radius: 14px;
       padding: 13px 14px;
       display: flex;
@@ -606,7 +622,7 @@
 
     .selected-box .s-name { font-weight: 800; font-size: 0.94rem; }
     .selected-box .s-cat { font-size: 0.76rem; color: var(--muted); }
-    .selected-box .s-price { font-weight: 900; font-size: 0.98rem; color: #7dd3fc; white-space: nowrap; }
+    .selected-box .s-price { font-weight: 900; font-size: 0.98rem; color: #93c5fd; white-space: nowrap; }
 
     .mode-switch {
       display: grid;
@@ -632,7 +648,7 @@
     }
 
     .mode-btn.active-site { background: linear-gradient(135deg, var(--primary), var(--primary-2)); color: #fff; }
-    .mode-btn.active-tg { background: linear-gradient(135deg, var(--tg), var(--tg-dark)); color: #fff; }
+    .mode-btn.active-wa { background: linear-gradient(135deg, var(--wa), var(--wa-dark)); color: #fff; }
 
     .form-group { margin-bottom: 13px; }
     .form-group label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; color: #e2e8f0; }
@@ -649,13 +665,13 @@
       outline: none;
     }
 
-    .form-group input:focus { border-color: var(--tg); }
+    .form-group input:focus { border-color: var(--primary); }
     .form-hint { font-size: 0.73rem; color: var(--muted); margin-top: 5px; }
 
     .upload-box {
       position: relative;
       border: 1.5px dashed rgba(56, 189, 248, 0.45);
-      background: rgba(34, 158, 217, 0.06);
+      background: rgba(59, 130, 246, 0.06);
       border-radius: 14px;
       padding: 16px 14px;
       text-align: center;
@@ -715,10 +731,10 @@
       cursor: pointer;
     }
 
-    .tg-notice {
-      background: rgba(34, 158, 217, 0.1);
-      border: 1px solid rgba(34, 158, 217, 0.3);
-      color: #bae6fd;
+    .wa-notice {
+      background: rgba(37, 211, 102, 0.1);
+      border: 1px solid rgba(37, 211, 102, 0.3);
+      color: #bbf7d0;
       border-radius: 13px;
       padding: 12px 13px;
       font-size: 0.79rem;
@@ -726,7 +742,7 @@
       margin-bottom: 14px;
     }
 
-    .btn-submit-site, .btn-submit-tg {
+    .btn-submit-site, .btn-submit-wa {
       width: 100%;
       padding: 13px 18px;
       border: none;
@@ -744,7 +760,7 @@
 
     .btn-submit-site { background: linear-gradient(135deg, var(--primary), var(--primary-2)); }
     .btn-submit-site:disabled { opacity: 0.65; cursor: not-allowed; }
-    .btn-submit-tg { background: linear-gradient(135deg, var(--tg), var(--tg-dark)); }
+    .btn-submit-wa { background: linear-gradient(135deg, var(--wa), var(--wa-dark)); }
 
     .error-msg {
       display: none;
@@ -785,13 +801,13 @@
       padding: 8px 16px;
       font-weight: 900;
       font-size: 1rem;
-      color: #7dd3fc;
+      color: #93c5fd;
       letter-spacing: 0.04em;
       margin-bottom: 14px;
       direction: ltr;
     }
 
-    .card-pay-box {
+    .pay-box {
       display: none;
       background: rgba(34, 197, 94, 0.08);
       border: 1px solid rgba(34, 197, 94, 0.3);
@@ -800,10 +816,10 @@
       margin-bottom: 14px;
       text-align: center;
     }
-    .card-pay-box.show { display: block; }
-    .card-pay-num { font-size: 1.02rem; font-weight: 900; letter-spacing: 0.08em; color: #86efac; direction: ltr; margin: 4px 0; }
-    .card-pay-holder { font-size: 0.78rem; color: #cbd5e1; margin-bottom: 8px; }
-    .btn-copy-card {
+    .pay-box.show { display: block; }
+    .pay-num { font-size: 1.02rem; font-weight: 900; letter-spacing: 0.06em; color: #86efac; direction: ltr; margin: 4px 0; }
+    .pay-holder { font-size: 0.78rem; color: #cbd5e1; margin-bottom: 8px; }
+    .btn-copy-pay {
       padding: 6px 14px;
       border-radius: 9px;
       border: 1px solid rgba(34, 197, 94, 0.4);
@@ -857,21 +873,22 @@
     <div class="container header-inner">
       <a href="#" class="brand">
         <div class="brand-logo" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <img src="logo.jpg" alt="Nexify Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+          <svg style="display:none;" width="22" height="22" viewBox="0 0 24 24" fill="none">
             <path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z" fill="#ffffff"/>
           </svg>
         </div>
         <div>
-          <div class="brand-title">نکسیفای ایران | Nexify</div>
+          <div class="brand-title">نکسیفای | Nexify</div>
           <div class="brand-sub">فروشگاه یوسی، استارز و پریمیوم</div>
         </div>
       </a>
 
-      <a class="btn-tg-top" id="headerTgBtn" href="#" target="_blank" rel="noopener">
+      <a class="btn-wa-top" id="headerWaBtn" href="#" target="_blank" rel="noopener">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42Z"/>
+          <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .12 5.35.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.82h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
         </svg>
-        <span>پشتیبانی تلگرام</span>
+        <span>پشتیبانی واتساپ</span>
       </a>
     </div>
   </header>
@@ -879,9 +896,9 @@
   <main class="container">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-badge">⚡ تحویل آنی • پرداخت ریالی کارت‌به‌کارت</div>
+      <div class="hero-badge">⚡ تحویل آنی • پرداخت آسان به افغانی (حساب‌پی)</div>
       <h1>خرید قانونی <span>یوسی پابجی، استارز و پریمیوم تلگرام</span></h1>
-      <p>قیمت شفاف به تومان، فعال‌سازی ایمن بدون نیاز به رمز اکانت و هماهنگی سریع از طریق تلگرام.</p>
+      <p>قیمت شفاف به افغانی، فعال‌سازی ایمن بدون نیاز به رمز اکانت و هماهنگی سریع از طریق واتساپ.</p>
       <div class="hero-actions">
         <a href="#catalog" class="btn-primary">مشاهده لیست قیمت‌ها</a>
         <button type="button" class="btn-outline" onclick="selectCategory('uc'); document.getElementById('catalog').scrollIntoView();">بسته‌های یوسی پابجی</button>
@@ -893,7 +910,7 @@
         <div class="feature-card">
           <div class="feature-icon">⚡</div>
           <div class="feature-title">تحویل سریع</div>
-          <div class="feature-desc">انجام فوری پس از تأیید واریز</div>
+          <div class="feature-desc">انجام فوری پس از تأیید پرداخت</div>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🔒</div>
@@ -902,13 +919,13 @@
         </div>
         <div class="feature-card">
           <div class="feature-icon">💳</div>
-          <div class="feature-title">پرداخت کارت‌به‌کارت</div>
-          <div class="feature-desc">واریز آسان ریالی از تمام کارت‌های شتاب</div>
+          <div class="feature-title">پرداخت آسان (حساب‌پی)</div>
+          <div class="feature-desc">پرداخت سریع و مطمئن به افغانی</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">✈️</div>
+          <div class="feature-icon">💬</div>
           <div class="feature-title">پشتیبانی مستقیم</div>
-          <div class="feature-desc">پاسخگویی سریع در تلگرام رسمی</div>
+          <div class="feature-desc">پاسخگویی سریع در واتساپ رسمی</div>
         </div>
       </div>
     </section>
@@ -917,11 +934,11 @@
     <section id="catalog" class="catalog-section">
       <div class="section-head">
         <div>
-          <h2>محصولات و لیست قیمت (تومان)</h2>
+          <h2>محصولات و لیست قیمت (افغانی)</h2>
           <p>بسته دلخواه خود را انتخاب کنید و روی «ثبت سفارش» بزنید</p>
         </div>
         <div class="search-box">
-          <input id="searchInput" type="text" placeholder="جستجوی بسته (مثلاً 385 یا 1000)..." autocomplete="off" />
+          <input id="searchInput" type="text" placeholder="جستجوی بسته (مثلاً 325 یا 1000)..." autocomplete="off" />
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8"></circle>
             <path d="M21 21l-4.35-4.35"></path>
@@ -942,7 +959,7 @@
     <!-- Steps & FAQ -->
     <section class="info-section">
       <div class="panel">
-        <h3>نحوه ثبت سفارش در نکسیفای ایران</h3>
+        <h3>نحوه ثبت سفارش در نکسیفای</h3>
         <div class="step-list">
           <div class="step-item">
             <div class="step-num">۱</div>
@@ -955,14 +972,14 @@
             <div class="step-num">۲</div>
             <div>
               <strong>ثبت آیدی + اسکرین‌شات پروفایل</strong>
-              <span>سفارش را در سایت ثبت کنید یا مستقیم به تلگرام بفرستید تا آیدی شما بدون هیچ خطایی بررسی شود.</span>
+              <span>سفارش را در سایت ثبت کنید یا مستقیم به واتساپ بفرستید تا آیدی شما بدون هیچ خطایی بررسی شود.</span>
             </div>
           </div>
           <div class="step-item">
             <div class="step-num">۳</div>
             <div>
-              <strong>کارت‌به‌کارت و تحویل فوری</strong>
-              <span>پس از دریافت شماره کارت و ارسال رسید واریز در تلگرام، بسته شما قانونی و فوری فعال می‌شود.</span>
+              <strong>پرداخت به افغانی و تحویل فوری</strong>
+              <span>پس از پرداخت از طریق حساب‌پی و ارسال رسید در واتساپ، بسته شما قانونی و فوری فعال می‌شود.</span>
             </div>
           </div>
         </div>
@@ -972,11 +989,11 @@
         <h3>سوالات متداول و امنیت خرید</h3>
         <div class="faq-item">
           <div class="faq-q">پرداخت چگونه انجام می‌شود؟</div>
-          <div class="faq-a">پس از ثبت سفارش و ارسال کد پیگیری به پشتیبانی تلگرام (<span id="faqTgHandle" dir="ltr">@Nexify_iran</span>)، شماره کارت جهت واریز به تومان برای شما ارسال می‌شود.</div>
+          <div class="faq-a">پس از ثبت سفارش و ارسال کد پیگیری به واتساپ پشتیبانی (<span id="faqWaNumber" dir="ltr">0787861544</span>)، مشخصات پرداخت حساب‌پی به افغانی برایتان ارسال می‌شود.</div>
         </div>
         <div class="faq-item">
-          <div class="faq-q">قانون امنیت کارت بانکی چیست؟</div>
-          <div class="faq-a">برای حفظ امنیت حساب‌ها و جلوگیری از واریز با کارت‌های نامعتبر، در سفارش‌های مبلغ بالا واریز باید با کارت بانکی به نام خود خریدار انجام شود.</div>
+          <div class="faq-q">تحویل سفارش چقدر زمان می‌برد؟</div>
+          <div class="faq-a">پس از تأیید پرداخت، شارژ یوسی، استارز یا فعال‌سازی پریمیوم در کوتاه‌ترین زمان (معمولاً چند دقیقه) انجام می‌شود.</div>
         </div>
         <div class="faq-item">
           <div class="faq-q">آیا نیاز به رمز اکانت یا ورود به حساب است؟</div>
@@ -990,19 +1007,19 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <div style="font-weight: 800; font-size: 0.98rem;">نکسیفای ایران | Nexify Iran</div>
-        <div class="footer-meta">فروش قانونی یوسی پابجی، استارز و پریمیوم تلگرام</div>
+        <div style="font-weight: 800; font-size: 0.98rem;">نکسیفای | Nexify</div>
+        <div class="footer-meta">فروش قانونی یوسی پابجی، استارز و پریمیوم تلگرام در افغانستان</div>
       </div>
-      <a class="footer-tg" id="footerTgBtn" href="#" target="_blank" rel="noopener">
-        تلگرام پشتیبانی: <span id="footerTgHandle" dir="ltr">@Nexify_iran</span>
+      <a class="footer-wa" id="footerWaBtn" href="#" target="_blank" rel="noopener">
+        واتساپ پشتیبانی: <span id="footerWaNumber" dir="ltr">0787861544</span>
       </a>
     </div>
   </footer>
 
-  <!-- Floating Telegram -->
-  <a class="float-tg" id="floatTgBtn" href="#" target="_blank" rel="noopener" aria-label="پشتیبانی تلگرام">
+  <!-- Floating WhatsApp -->
+  <a class="float-wa" id="floatWaBtn" href="#" target="_blank" rel="noopener" aria-label="پشتیبانی واتساپ">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42Z"/>
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.47 0 .12 5.35.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.49-8.42ZM12.07 21.82h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
     </svg>
   </a>
 
@@ -1027,8 +1044,8 @@
           <button type="button" id="tabSiteBtn" class="mode-btn active-site" onclick="setOrderMode('site')">
             🖼️ ثبت در سایت (با عکس)
           </button>
-          <button type="button" id="tabTgBtn" class="mode-btn" onclick="setOrderMode('telegram')">
-            ✈️ سفارش در تلگرام
+          <button type="button" id="tabWaBtn" class="mode-btn" onclick="setOrderMode('whatsapp')">
+            💬 سفارش در واتساپ
           </button>
         </div>
 
@@ -1048,8 +1065,8 @@
           </div>
 
           <div class="form-group">
-            <label for="siteContactInput">آیدی تلگرام یا شماره موبایل شما (جهت هماهنگی پرداخت)</label>
-            <input id="siteContactInput" type="text" dir="ltr" required placeholder="@username یا 09XXXXXXXXX" />
+            <label for="sitePhoneInput">شماره واتساپ شما (جهت هماهنگی پرداخت)</label>
+            <input id="sitePhoneInput" type="tel" dir="ltr" required placeholder="07XXXXXXXX" />
           </div>
 
           <div class="form-group">
@@ -1075,25 +1092,25 @@
           </button>
         </form>
 
-        <!-- Mode 2: Direct Telegram -->
-        <form id="tgOrderForm" class="hidden" onsubmit="submitTelegramOrder(event)">
+        <!-- Mode 2: Direct WhatsApp -->
+        <form id="waOrderForm" class="hidden" onsubmit="submitWhatsappOrder(event)">
           <div class="form-group">
-            <label id="tgAccountLabel" for="tgAccountInput">آیدی اکانت</label>
-            <input id="tgAccountInput" type="text" required placeholder="" />
-            <div class="form-hint" id="tgAccountHint"></div>
+            <label id="waAccountLabel" for="waAccountInput">آیدی اکانت</label>
+            <input id="waAccountInput" type="text" required placeholder="" />
+            <div class="form-hint" id="waAccountHint"></div>
           </div>
 
           <div class="form-group">
-            <label id="tgNameLabel" for="tgNameInput">نام اکانت (اختیاری)</label>
-            <input id="tgNameInput" type="text" placeholder="نام داخل بازی یا تلگرام" />
+            <label id="waNameLabel" for="waNameInput">نام اکانت (اختیاری)</label>
+            <input id="waNameInput" type="text" placeholder="نام داخل بازی یا تلگرام" />
           </div>
 
-          <div class="tg-notice">
-            📌 پس از باز شدن چت <strong><span id="noticeTgHandle" dir="ltr">@Nexify_iran</span></strong>، متن آماده را ارسال کنید تا شماره کارت برایتان فرستاده شود. ارسال اسکرین‌شات پروفایل باعث تحویل سریع‌تر می‌شود.
+          <div class="wa-notice">
+            📌 پس از باز شدن چت واتساپ <strong><span id="noticeWaNumber" dir="ltr">0787861544</span></strong>، متن آماده را ارسال کنید تا مشخصات پرداخت حساب‌پی برایتان فرستاده شود. ارسال اسکرین‌شات پروفایل باعث تحویل سریع‌تر می‌شود.
           </div>
 
-          <button type="submit" class="btn-submit-tg">
-            ادامه و ارسال سفارش در تلگرام
+          <button type="submit" class="btn-submit-wa">
+            ادامه و ارسال سفارش در واتساپ
           </button>
         </form>
       </div>
@@ -1102,20 +1119,20 @@
       <div id="orderSuccessBox" class="success-box">
         <div class="success-check">✓</div>
         <h4>سفارش شما با موفقیت ثبت شد!</h4>
-        <p id="successSubText">کد پیگیری زیر را به پشتیبانی تلگرام بفرستید تا شماره کارت برای شما ارسال شود.</p>
-        <div class="track-pill" id="trackCodeDisplay">NXIR-00000</div>
+        <p id="successSubText">کد پیگیری زیر را به واتساپ پشتیبانی بفرستید تا مشخصات پرداخت برای شما ارسال شود.</p>
+        <div class="track-pill" id="trackCodeDisplay">NX-00000</div>
 
-        <!-- Optional Card Box (automatically shown when PAYMENT_CARD is filled) -->
-        <div id="cardPayBox" class="card-pay-box">
-          <div style="font-size:0.78rem; color:#bbf7d0;">شماره کارت جهت واریز به تومان:</div>
-          <div class="card-pay-num" id="cardPayNumber"></div>
-          <div class="card-pay-holder" id="cardPayHolder"></div>
-          <button type="button" id="copyCardBtn" class="btn-copy-card" onclick="copyCardNumber()">کپی شماره کارت</button>
+        <!-- Optional HesabPay Box -->
+        <div id="payBox" class="pay-box">
+          <div style="font-size:0.78rem; color:#bbf7d0;">شماره حساب‌پی جهت پرداخت به افغانی:</div>
+          <div class="pay-num" id="payNumber"></div>
+          <div class="pay-holder" id="payHolder"></div>
+          <button type="button" id="copyPayBtn" class="btn-copy-pay" onclick="copyPayNumber()">کپی شماره حساب‌پی</button>
         </div>
 
         <img id="successThumb" class="success-thumb" alt="اسکرین‌شات ثبت‌شده" />
-        <a id="successTgBtn" href="#" target="_blank" rel="noopener" class="btn-submit-tg">
-          ارسال کد پیگیری به تلگرام
+        <a id="successWaBtn" href="#" target="_blank" rel="noopener" class="btn-submit-wa">
+          ارسال کد پیگیری به واتساپ
         </a>
         <button type="button" id="copyOrderBtn" class="btn-copy-order" onclick="copyLastOrderText()">
           📋 کپی کردن متن سفارش و کد پیگیری
@@ -1128,45 +1145,45 @@
   </div>
 
   <script>
-    // ====== تنظیمات اصلی سایت ایران ======
-    const TELEGRAM_USERNAME = "Nexify_iran";
-    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzWbd7dir8GVEf5YA1nmtMnMUH2MXfHX8GxKfBTs586hmuzZpLAhntMf3wNg9zfDLKL6g/exec";
-    // اگر بعداً خواستید شماره کارت مستقیم در سایت نمایش داده شود، این دو مورد را پر کنید:
-    const PAYMENT_CARD = "";
-    const PAYMENT_HOLDER = "";
+    // ====== تنظیمات اصلی سایت افغانستان ======
+    const WHATSAPP_DISPLAY = "0787861544";
+    const WHATSAPP_INTL = "93787861544";
+    const GOOGLE_SCRIPT_URL = "";
+    const HESABPAY_NUMBER = "";
+    const HESABPAY_HOLDER = "";
 
-    // ====== ۲۵ بسته با قیمت‌های ثابت به تومان ======
+    // ====== ۲۵ بسته با قیمت‌های جدید یوسی و قیمت ثابت استارز و پریمیوم (افغانی) ======
     const PRODUCTS = [
-      // یوسی پابجی موبایل (۹ بسته)
-      { id: "uc-60", cat: "uc", name: "60 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 431000 },
-      { id: "uc-385", cat: "uc", name: "385 UC (پکیج رویال پس)", sub: "مناسب فعال‌سازی کامل رویال پس", price: 2359000, badge: "پکیج رویال پس", featured: "gold" },
-      { id: "uc-660", cat: "uc", name: "660 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 3583000 },
-      { id: "uc-1800", cat: "uc", name: "1,800 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 8708000 },
-      { id: "uc-3850", cat: "uc", name: "3,850 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 17007000 },
-      { id: "uc-8100", cat: "uc", name: "8,100 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 33514000 },
-      { id: "uc-16200", cat: "uc", name: "16,200 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 63037000 },
-      { id: "uc-24300", cat: "uc", name: "24,300 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 92469000 },
-      { id: "uc-32400", cat: "uc", name: "32,400 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 145347000 },
+      // یوسی پابجی موبایل (۹ بسته با قیمت جدید)
+      { id: "uc-60", cat: "uc", name: "60 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 80 },
+      { id: "uc-325", cat: "uc", name: "325 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 390 },
+      { id: "uc-385", cat: "uc", name: "385 UC (پکیج رویال پس)", sub: "مناسب فعال‌سازی کامل رویال پس", price: 510, badge: "پکیج رویال پس", featured: "gold" },
+      { id: "uc-1800", cat: "uc", name: "1,800 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 1710 },
+      { id: "uc-3850", cat: "uc", name: "3,850 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 3450 },
+      { id: "uc-8100", cat: "uc", name: "8,100 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 6690 },
+      { id: "uc-16200", cat: "uc", name: "16,200 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 13290 },
+      { id: "uc-24300", cat: "uc", name: "24,300 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 19790 },
+      { id: "uc-32400", cat: "uc", name: "32,400 UC پابجی", sub: "شارژ مستقیم با آیدی", price: 26290 },
 
-      // پریمیوم تلگرام (۳ بسته)
-      { id: "pr-3m", cat: "premium", name: "پریمیوم ۳ ماهه تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 7030000 },
-      { id: "pr-6m", cat: "premium", name: "پریمیوم ۶ ماهه تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 8390000 },
-      { id: "pr-12m", cat: "premium", name: "پریمیوم ۱ ساله تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 12245000, badge: "به‌صرفه‌ترین", badgeStyle: "purple", featured: "premium" },
+      // پریمیوم تلگرام (۳ بسته - بدون تغییر)
+      { id: "pr-3m", cat: "premium", name: "پریمیوم ۳ ماهه تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 1550 },
+      { id: "pr-6m", cat: "premium", name: "پریمیوم ۶ ماهه تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 1850 },
+      { id: "pr-12m", cat: "premium", name: "پریمیوم ۱ ساله تلگرام", sub: "فعال‌سازی رسمی بدون رمز", price: 2400, badge: "به‌صرفه‌ترین", badgeStyle: "purple", featured: "premium" },
 
-      // استارز تلگرام (۱۳ بسته)
-      { id: "st-50", cat: "stars", name: "50 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 431000 },
-      { id: "st-75", cat: "stars", name: "75 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 635000 },
-      { id: "st-100", cat: "stars", name: "100 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 862000 },
-      { id: "st-150", cat: "stars", name: "150 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 1225000 },
-      { id: "st-250", cat: "stars", name: "250 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 2132000 },
-      { id: "st-350", cat: "stars", name: "350 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 2721000 },
-      { id: "st-500", cat: "stars", name: "500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 3855000, badge: "پرفروش", badgeStyle: "blue" },
-      { id: "st-750", cat: "stars", name: "750 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 5216000 },
-      { id: "st-1000", cat: "stars", name: "1,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 7166000, badge: "محبوب", badgeStyle: "blue" },
-      { id: "st-1500", cat: "stars", name: "1,500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 10612000 },
-      { id: "st-2500", cat: "stars", name: "2,500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 14921000 },
-      { id: "st-5000", cat: "stars", name: "5,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 28299000 },
-      { id: "st-10000", cat: "stars", name: "10,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 52697000 }
+      // استارز تلگرام (۱۳ بسته - بدون تغییر)
+      { id: "st-50", cat: "stars", name: "50 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 85 },
+      { id: "st-75", cat: "stars", name: "75 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 100 },
+      { id: "st-100", cat: "stars", name: "100 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 140 },
+      { id: "st-150", cat: "stars", name: "150 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 210 },
+      { id: "st-250", cat: "stars", name: "250 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 350 },
+      { id: "st-350", cat: "stars", name: "350 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 490 },
+      { id: "st-500", cat: "stars", name: "500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 670, badge: "پرفروش", badgeStyle: "blue" },
+      { id: "st-750", cat: "stars", name: "750 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 945 },
+      { id: "st-1000", cat: "stars", name: "1,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 1385, badge: "محبوب", badgeStyle: "blue" },
+      { id: "st-1500", cat: "stars", name: "1,500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 1995 },
+      { id: "st-2500", cat: "stars", name: "2,500 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 3095 },
+      { id: "st-5000", cat: "stars", name: "5,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 5995 },
+      { id: "st-10000", cat: "stars", name: "10,000 استارز تلگرام", sub: "ارسال آنی به یوزرنیم", price: 11355 }
     ];
 
     const CATEGORY_META = {
@@ -1182,19 +1199,18 @@
     let uploadedImageName = "";
     let lastOrderSummaryText = "";
 
-    function formatToman(num) {
+    function formatAfn(num) {
       return Number(num).toLocaleString("en-US");
     }
 
-    function initTelegramLinks() {
-      const baseUrl = `https://t.me/${TELEGRAM_USERNAME}`;
-      const handle = `@${TELEGRAM_USERNAME}`;
-      document.getElementById("headerTgBtn").href = baseUrl;
-      document.getElementById("footerTgBtn").href = baseUrl;
-      document.getElementById("floatTgBtn").href = baseUrl;
-      document.getElementById("footerTgHandle").textContent = handle;
-      document.getElementById("faqTgHandle").textContent = handle;
-      document.getElementById("noticeTgHandle").textContent = handle;
+    function initWhatsappLinks() {
+      const baseUrl = `https://wa.me/${WHATSAPP_INTL}`;
+      document.getElementById("headerWaBtn").href = baseUrl;
+      document.getElementById("footerWaBtn").href = baseUrl;
+      document.getElementById("floatWaBtn").href = baseUrl;
+      document.getElementById("footerWaNumber").textContent = WHATSAPP_DISPLAY;
+      document.getElementById("faqWaNumber").textContent = WHATSAPP_DISPLAY;
+      document.getElementById("noticeWaNumber").textContent = WHATSAPP_DISPLAY;
     }
 
     function updateCounts() {
@@ -1254,8 +1270,8 @@
                     </div>
                     <div class="card-bottom">
                       <div class="price-wrap">
-                        <span class="price-num">${formatToman(p.price)}</span>
-                        <span class="price-unit">تومان</span>
+                        <span class="price-num">${formatAfn(p.price)}</span>
+                        <span class="price-unit">افغانی</span>
                       </div>
                       <button type="button" class="btn-order" onclick="openModal('${p.id}')">ثبت سفارش</button>
                     </div>
@@ -1292,20 +1308,20 @@
     function setOrderMode(mode) {
       showError("");
       const tabSiteBtn = document.getElementById("tabSiteBtn");
-      const tabTgBtn = document.getElementById("tabTgBtn");
+      const tabWaBtn = document.getElementById("tabWaBtn");
       const siteForm = document.getElementById("siteOrderForm");
-      const tgForm = document.getElementById("tgOrderForm");
+      const waForm = document.getElementById("waOrderForm");
 
       if (mode === "site") {
         tabSiteBtn.className = "mode-btn active-site";
-        tabTgBtn.className = "mode-btn";
+        tabWaBtn.className = "mode-btn";
         siteForm.classList.remove("hidden");
-        tgForm.classList.add("hidden");
+        waForm.classList.add("hidden");
       } else {
         tabSiteBtn.className = "mode-btn";
-        tabTgBtn.className = "mode-btn active-tg";
+        tabWaBtn.className = "mode-btn active-wa";
         siteForm.classList.add("hidden");
-        tgForm.classList.remove("hidden");
+        waForm.classList.remove("hidden");
       }
     }
 
@@ -1316,12 +1332,12 @@
       const meta = CATEGORY_META[selectedProduct.cat];
       document.getElementById("mName").textContent = selectedProduct.name;
       document.getElementById("mCat").textContent = meta.label;
-      document.getElementById("mPrice").textContent = `${formatToman(selectedProduct.price)} تومان`;
+      document.getElementById("mPrice").textContent = `${formatAfn(selectedProduct.price)} افغانی`;
 
       document.getElementById("orderFormContainer").classList.remove("hidden");
       document.getElementById("orderSuccessBox").classList.remove("show");
       document.getElementById("siteOrderForm").reset();
-      document.getElementById("tgOrderForm").reset();
+      document.getElementById("waOrderForm").reset();
       clearScreenshot();
       setOrderMode("site");
 
@@ -1340,11 +1356,11 @@
       document.getElementById("siteNameLabel").textContent = nameLabelText;
       document.getElementById("siteNameInput").placeholder = isUC ? "نام داخل بازی" : "نام پروفایل تلگرام";
 
-      document.getElementById("tgAccountLabel").textContent = labelText;
-      document.getElementById("tgAccountInput").placeholder = placeholderText;
-      document.getElementById("tgAccountInput").dir = "ltr";
-      document.getElementById("tgAccountHint").textContent = hintText;
-      document.getElementById("tgNameLabel").textContent = `${nameLabelText} (اختیاری)`;
+      document.getElementById("waAccountLabel").textContent = labelText;
+      document.getElementById("waAccountInput").placeholder = placeholderText;
+      document.getElementById("waAccountInput").dir = "ltr";
+      document.getElementById("waAccountHint").textContent = hintText;
+      document.getElementById("waNameLabel").textContent = `${nameLabelText} (اختیاری)`;
 
       document.getElementById("orderModal").classList.add("open");
     }
@@ -1405,7 +1421,7 @@
     }
 
     function generateTrackingCode() {
-      return `NXIR-${Math.floor(10000 + Math.random() * 90000)}`;
+      return `NX-${Math.floor(10000 + Math.random() * 90000)}`;
     }
 
     async function submitSiteOrder(e) {
@@ -1415,9 +1431,9 @@
 
       const accountId = document.getElementById("siteAccountInput").value.trim();
       const accountName = document.getElementById("siteNameInput").value.trim();
-      const customerContact = document.getElementById("siteContactInput").value.trim();
+      const customerPhone = document.getElementById("sitePhoneInput").value.trim();
 
-      if (!accountId || !accountName || !customerContact) {
+      if (!accountId || !accountName || !customerPhone) {
         showError("لطفاً تمام فیلدهای مشخصات را کامل پر کنید.");
         return;
       }
@@ -1439,10 +1455,10 @@
         orderId: trackCode,
         category: meta.label,
         product: selectedProduct.name,
-        priceToman: selectedProduct.price,
+        priceAfn: selectedProduct.price,
         accountId: accountId,
         accountName: accountName,
-        customerContact: customerContact,
+        customerPhone: customerPhone,
         imageName: `${trackCode}_${uploadedImageName}`,
         imageData: uploadedImageDataUrl
       };
@@ -1458,51 +1474,51 @@
         }
 
         lastOrderSummaryText = [
-          `سلام، سفارش من در سایت Nexify Iran ثبت شد:`,
+          `سلام، سفارش من در سایت Nexify ثبت شد:`,
           `کد پیگیری: ${trackCode}`,
           `بسته: ${selectedProduct.name}`,
-          `مبلغ: ${formatToman(selectedProduct.price)} تومان`,
+          `مبلغ: ${formatAfn(selectedProduct.price)} افغانی`,
           `${idLabel}: ${accountId}`,
           `نام اکانت: ${accountName}`,
-          `ارتباط با من: ${customerContact}`,
-          PAYMENT_CARD ? `(مبلغ را واریز و رسید را ارسال می‌کنم)` : `(لطفاً شماره کارت جهت واریز را ارسال کنید)`
+          `شماره واتساپ من: ${customerPhone}`,
+          HESABPAY_NUMBER ? `(مبلغ را واریز و رسید را ارسال می‌کنم)` : `(لطفاً مشخصات پرداخت حساب‌پی را ارسال کنید)`
         ].join("\n");
 
         document.getElementById("trackCodeDisplay").textContent = trackCode;
         document.getElementById("successThumb").src = uploadedImageDataUrl;
 
-        const tgBtn = document.getElementById("successTgBtn");
-        tgBtn.href = `https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(lastOrderSummaryText)}`;
-        tgBtn.textContent = `ارسال کد پیگیری به تلگرام (@${TELEGRAM_USERNAME})`;
+        const waBtn = document.getElementById("successWaBtn");
+        waBtn.href = `https://wa.me/${WHATSAPP_INTL}?text=${encodeURIComponent(lastOrderSummaryText)}`;
+        waBtn.textContent = `ارسال کد پیگیری به واتساپ (${WHATSAPP_DISPLAY})`;
 
-        const cardBox = document.getElementById("cardPayBox");
-        if (PAYMENT_CARD && PAYMENT_CARD.trim() !== "") {
-          document.getElementById("cardPayNumber").textContent = PAYMENT_CARD;
-          document.getElementById("cardPayHolder").textContent = PAYMENT_HOLDER ? `به نام: ${PAYMENT_HOLDER}` : "";
-          cardBox.classList.add("show");
-          document.getElementById("successSubText").textContent = "مبلغ سفارش را به کارت زیر واریز کرده و رسید آن را همراه با کد پیگیری به تلگرام بفرستید.";
+        const payBox = document.getElementById("payBox");
+        if (HESABPAY_NUMBER && HESABPAY_NUMBER.trim() !== "") {
+          document.getElementById("payNumber").textContent = HESABPAY_NUMBER;
+          document.getElementById("payHolder").textContent = HESABPAY_HOLDER ? `به نام: ${HESABPAY_HOLDER}` : "";
+          payBox.classList.add("show");
+          document.getElementById("successSubText").textContent = "مبلغ سفارش را به شماره حساب‌پی زیر پرداخت کرده و رسید آن را همراه با کد پیگیری به واتساپ بفرستید.";
         } else {
-          cardBox.classList.remove("show");
-          document.getElementById("successSubText").textContent = "کد پیگیری زیر را به پشتیبانی تلگرام بفرستید تا شماره کارت برای شما ارسال شده و شارژ فوری انجام شود.";
+          payBox.classList.remove("show");
+          document.getElementById("successSubText").textContent = "کد پیگیری زیر را به واتساپ پشتیبانی بفرستید تا مشخصات پرداخت برای شما ارسال شده و شارژ فوری انجام شود.";
         }
 
         document.getElementById("orderFormContainer").classList.add("hidden");
         document.getElementById("orderSuccessBox").classList.add("show");
       } catch (err) {
-        showError("خطا در اتصال. لطفاً اینترنت خود را بررسی کنید یا از تب «سفارش در تلگرام» اقدام کنید.");
+        showError("خطا در اتصال. لطفاً اینترنت خود را بررسی کنید یا از تب «سفارش در واتساپ» اقدام کنید.");
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = "ثبت سفارش در سایت";
       }
     }
 
-    function submitTelegramOrder(e) {
+    function submitWhatsappOrder(e) {
       e.preventDefault();
       if (!selectedProduct) return;
       showError("");
 
-      const accountId = document.getElementById("tgAccountInput").value.trim();
-      const accountName = document.getElementById("tgNameInput").value.trim();
+      const accountId = document.getElementById("waAccountInput").value.trim();
+      const accountName = document.getElementById("waNameInput").value.trim();
       if (!accountId) {
         showError("لطفاً آیدی اکانت را وارد کنید.");
         return;
@@ -1510,15 +1526,15 @@
 
       const idLabel = selectedProduct.cat === "uc" ? "آیدی پابجی" : "آیدی تلگرام";
       const lines = [
-        "سلام، سفارش جدید از سایت Nexify Iran:",
+        "سلام، سفارش جدید از سایت Nexify:",
         `بسته: ${selectedProduct.name}`,
-        `مبلغ: ${formatToman(selectedProduct.price)} تومان`,
+        `مبلغ: ${formatAfn(selectedProduct.price)} افغانی`,
         `${idLabel}: ${accountId}`
       ];
       if (accountName) lines.push(`نام اکانت: ${accountName}`);
-      lines.push("لطفاً شماره کارت جهت واریز را ارسال کنید.");
+      lines.push("لطفاً مشخصات پرداخت حساب‌پی را ارسال کنید.");
 
-      window.open(`https://t.me/${TELEGRAM_USERNAME}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
+      window.open(`https://wa.me/${WHATSAPP_INTL}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
       closeModal();
     }
 
@@ -1531,12 +1547,12 @@
       });
     }
 
-    function copyCardNumber() {
-      if (!PAYMENT_CARD) return;
-      navigator.clipboard.writeText(PAYMENT_CARD.replace(/\s+/g, "")).then(() => {
-        const btn = document.getElementById("copyCardBtn");
-        btn.textContent = "✓ شماره کارت کپی شد!";
-        setTimeout(() => { btn.textContent = "کپی شماره کارت"; }, 2200);
+    function copyPayNumber() {
+      if (!HESABPAY_NUMBER) return;
+      navigator.clipboard.writeText(HESABPAY_NUMBER.replace(/\s+/g, "")).then(() => {
+        const btn = document.getElementById("copyPayBtn");
+        btn.textContent = "✓ شماره حساب‌پی کپی شد!";
+        setTimeout(() => { btn.textContent = "کپی شماره حساب‌پی"; }, 2200);
       });
     }
 
@@ -1549,9 +1565,10 @@
       if (e.key === "Escape") closeModal();
     });
 
-    initTelegramLinks();
+    initWhatsappLinks();
     updateCounts();
     renderCatalog();
   </script>
 </body>
 </html>
+```
